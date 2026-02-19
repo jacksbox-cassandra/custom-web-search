@@ -1,0 +1,19 @@
+{
+  "name": "custom_web_search",
+  "version": "1.1.0",
+  "description": "OpenClaw skill for web search using DuckDuckGo (default) and Brave with bidirectional fallback and proxy support",
+  "main": "index.js",
+  "keywords": [
+    "openclaw",
+    "web search",
+    "duckduckgo",
+    "brave",
+    "search"
+  ],
+  "author": "OpenClaw User",
+  "license": "MIT",
+  "dependencies": {
+    "node-fetch": "^2.7.0",
+    "https-proxy-agent": "^7.0.4"
+  }
+}

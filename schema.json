@@ -1,0 +1,18 @@
+{
+  "title": "CustomWebSearch Skill Configuration",
+  "type": "object",
+  "properties": {
+    "provider": {
+      "type": "string",
+      "default": "duckduckgo",
+      "enum": ["duckduckgo", "brave"],
+      "description": "Default search provider. 'duckduckgo' (default) or 'brave'. Falls back to the other if this one fails and enableFallback is true."
+    },
+    "userAgent": { "type": "string", "default": "OpenClawCustomWebSearch/1.0", "description": "User-Agent header for API requests." },
+    "rateLimit": { "type": "integer", "default": 0, "minimum": 0, "description": "Requests per second rate limit. 0 means no limit." },
+    "proxy": { "type": ["string", "null"], "default": null, "description": "Proxy URL for requests (optional). Supports HTTP proxies." },
+    "enableFallback": { "type": "boolean", "default": true, "description": "Enable bidirectional fallback between DuckDuckGo and Brave APIs." },
+    "braveApiKey": { "type": ["string", "null"], "default": null, "description": "(Optional) API key for Brave Search API. Also reads from environment variable BRAVE_API_KEY." }
+  },
+  "required": []
+}
